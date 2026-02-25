@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Railway Reservation</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+</head>
+<body>
+  <header>
+    <h1>Contact Us</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Get in Touch</h2>
+    <p>Email: support@railwayreservation.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Address: Railway HQ, Bengaluru, India</p>
+
+    <h2>Send Us a Message</h2>
+    <form>
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Scanner Section -->
+  <section>
+    <h2>Scan Your Ticket QR Code</h2>
+    <div id="reader" style="width:300px;"></div>
+    <p id="scan-result"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Railway Reservation System</p>
+  </footer>
+
+  <script>
+    function onScanSuccess(decodedText, decodedResult) {
+      document.getElementById('scan-result').innerText = 
+        `Scanned Code: ${decodedText}`;
+    }
+
+    function onScanError(errorMessage) {
+      console.warn(`Scan error: ${errorMessage}`);
+    }
+
+    let html5QrcodeScanner = new Html5QrcodeScanner(
+      "reader", { fps: 10, qrbox: 250 });
+    html5QrcodeScanner.render(onScanSuccess, onScanError);
+  </script>
+</body>
+</html>

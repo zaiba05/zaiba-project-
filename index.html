@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Railway Reservation - Home</title>
+  <style>
+    /* Background image */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('download.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+    }
+
+    header, footer {
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: rgba(255,255,255,0.8);
+      border-radius: 10px;
+      margin: 20px auto;
+      width: 80%;
+    }
+
+    .services {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      text-align: center;
+      width: 250px;
+      background: rgba(255,255,255,0.9);
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      padding: 15px;
+    }
+
+    /* Round shape + animation for images */
+    .card img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 10px auto;
+      transition: transform 0.6s ease, box-shadow 0.6s ease;
+      animation: pulse 3s infinite;
+    }
+
+    .card img:hover {
+      transform: scale(1.15);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+    }
+
+    /* Continuous pulse animation */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    footer {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Railway Reservation System</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome Aboard!</h2>
+    <p>Book your train tickets with ease and comfort.</p>
+  </section>
+
+  <section class="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="easy booking.jpg" alt="Booking">
+        <h3>Easy Booking</h3>
+        <p>Reserve tickets online in just a few clicks.</p>
+      </div>
+      <div class="card">
+        <img src="comfort travel.jpg" alt="Comfort">
+        <h3>Comfort Travel</h3>
+        <p>Choose from multiple classes and amenities.</p>
+      </div>
+      <div class="card">
+        <img src="support section.jpg" alt="Support">
+        <h3>24/7 Support</h3>
+        <p>We’re here to assist you anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Railway Reservation System</p>
+  </footer>
+</body>
+</html>
